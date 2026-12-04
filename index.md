@@ -38,6 +38,7 @@ at the UdeA.
 
 ## Interests
 
-I am mainly interested in the fields of Systems Biology, Molecular Biology,
-Genetics and Bioinformatics. I am also an enthusiast of Linux and FOSS and
-would like to learn more about programming and its applications to biology.
+I am mainly interested in areas such as Sea Turtle conservation, animal
+migrations, Systems Biology, Molecular Biology, Genetics and Bioinformatics.
+I am also an enthusiast of Linux and FOSS and would like to learn more about
+programming and its applications to biology.
