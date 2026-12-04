@@ -20,6 +20,8 @@ website:
         href: teaching.md
       - icon: pencil-square
         href: posts.md
+      - icon: book
+        href: about.qmd
 
     tools:
       - icon: envelope-fill

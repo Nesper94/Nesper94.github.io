@@ -1,0 +1,29 @@
+---
+title: "Libros"
+comments: false
+---
+
+## Libros favoritos
+
+- La ciudad del pez elefante
+- Los viajes más increíbles: Maravillas de la navegación animal
+- El infinito en un junco - Irene Vallejo
+- Guía del autoestopista galáctico - Douglas Adams
+- El pulgar del panda - Stephen Jay Gould
+- Colapso - Jared Diamond
+- Un mundo feliz - Aldous Huxley
+- Frankenstein - Mary Shelley
+- Misery - Stephen King
+- Todos los de Julio Verne, pero especialmente le tengo mucho cariño a Viaje
+  al centro de la tierra y a 20.000 leguas de viaje submarino
+- El silmarilión - J. R. R. Tokien
+- El lenguaje de las matemáticas - Keith Devlin
+- ¿Está usted de broma Sr. Feynman?
+- El placer de descubrir - Richard Feynman
+- El nombre de la rosa - Umberto Eco
+- Nuestra señora de París - Victor Hugo
+- Robinson Crusoe - Daniel Defoe
+- El octavo día de la creación
+- Alicia en el país de las maravillas - Lewis Carroll
+- Raíces - Alex Haley
+- Gödel, Escher, Bach, un eterno y grácil bucle - Douglas Hofstadter
